@@ -51,3 +51,16 @@ alert(age);
 
 let name = prompt("Введите ваше имя");
 alert(`"Привет, " ${name} "!"`)
+
+
+//Дополнительно
+let number = prompt("Загадайте любое число");
+let doubleNumber = number * 2;
+alert(doubleNumber);
+let addTen = doubleNumber + 10;
+alert(addTen);
+let divideByTwo = addTen / 2;
+alert(divideByTwo);
+let subtractOriginal = divideByTwo - number;
+alert(subtractOriginal);
+alert("Финальный ответ всегда равен 5!");
